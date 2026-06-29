@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1d1d1f">
+  <title>Drill Note (MUE401) — Réglages</title>
+  <link rel="stylesheet" href="app.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%81%3C/text%3E%3C/svg%3E">
+</head>
+<body data-page="settings">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-flag" aria-hidden="true">&#127937;</span>
+      <span class="brand-text">Drill Note <span class="brand-sub">(MUE401) &mdash; T.Pilote / A.Cayer</span></span>
+    </div>
+    <nav class="app-nav" aria-label="Navigation principale">
+      <a class="nav-link" href="index.html">Carte</a>
+      <a class="nav-link" href="overview.html">Vue d'ensemble</a>
+      <a class="nav-link active" href="settings.html" aria-current="page">Réglages</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <div id="loginView" class="login-wrap" hidden>
+      <form class="login-card" id="loginForm">
+        <h1 class="page-title">Réglages administrateur</h1>
+        <p class="login-text">Cette section est protégée. Entrez le mot de passe pour continuer.</p>
+        <p class="login-error" id="loginError" role="alert" hidden>Mot de passe incorrect.</p>
+        <label for="pwd">Mot de passe</label>
+        <input type="password" id="pwd" name="password" autocomplete="current-password" required autofocus>
+        <button class="btn btn-primary" type="submit">Entrer</button>
+      </form>
+    </div>
+
+    <div id="settingsView" class="settings-wrap" hidden>
+      <div class="settings-head">
+        <h1 class="page-title">Réglages administrateur</h1>
+        <div class="settings-actions">
+          <button class="btn" id="resetBtn">Réinitialiser</button>
+          <button class="btn" id="logoutBtn">Se déconnecter</button>
+        </div>
+      </div>
+
+      <section class="settings-card">
+        <h2>1. Participants</h2>
+        <p class="card-help">Modifiez les noms, ajoutez ou supprimez des étudiants.</p>
+        <div id="participantsList" class="stack-list"></div>
+        <button class="btn btn-primary" id="addStudent">+ Ajouter un étudiant</button>
+      </section>
+
+      <section class="settings-card">
+        <h2>2. Bornes de la route</h2>
+        <p class="card-help">Nom et couleur de chaque borne. Ajoutez ou supprimez des bornes.</p>
+        <div id="bornesList" class="stack-list"></div>
+        <button class="btn btn-primary" id="addBorne">+ Ajouter une borne</button>
+      </section>
+
+      <section class="settings-card">
+        <h2>3. Liens des bornes</h2>
+        <p class="card-help">Un lien web par borne (synchronisé avec la liste ci-dessus).</p>
+        <div id="borneLinksList" class="stack-list"></div>
+      </section>
+
+      <section class="settings-card">
+        <h2>4. Ressources (panneau latéral)</h2>
+        <p class="card-help">Noms et liens des bornes de ressources. Ajoutez ou supprimez des ressources.</p>
+        <div id="resourceSettingsList" class="stack-list"></div>
+        <button class="btn btn-primary" id="addResource">+ Ajouter une ressource</button>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
